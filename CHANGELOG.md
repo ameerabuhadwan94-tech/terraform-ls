@@ -1,3 +1,56 @@
+## 0.39.1 (28 October 2026)
+
+ENHANCEMENTS:
+
+* Upgraded Terraform Policy syntax compatibility to v0.5.x ([#2202](https://github.com/hashicorp/terraform-ls/issues/2202))
+
+INTERNAL:
+
+* Bumped: go version 1.26.8 ([#2197](https://github.com/hashicorp/terraform-ls/issues/2197))
+
+## 0.39.0 (23 July 2026)
+
+ENHANCEMENTS:
+
+* Add support for Terraform Policy files. This provides block and attribute completion, hover, and diagnostics along with syntax validation for Terraform Policy files. ([#2105](https://github.com/hashicorp/terraform-ls/issues/2105)) ([#2156](https://github.com/hashicorp/terraform-ls/issues/2156))
+
+## 0.39.0-beta5 (09 July 2026)
+
+ENHANCEMENTS:
+
+* Bumped terraform-schema ([#2149](https://github.com/hashicorp/terraform-ls/issues/2149))
+
+## 0.39.0-beta4 (04 March 2026)
+
+INTERNAL:
+
+* Bumped terraform-schema ([#2070](https://github.com/hashicorp/terraform-ls/issues/2070)) ([#2074](https://github.com/hashicorp/terraform-ls/issues/2074))
+
+## 0.39.0-beta3 (23 February 2026)
+
+ENHANCEMENTS:
+
+* Bumped terraform-schema ([#2078](https://github.com/hashicorp/terraform-ls/issues/2078))
+
+## 0.39.0-beta2 (10 February 2026)
+
+ENHANCEMENTS:
+
+* Bumped terraform-schema ([#2065](https://github.com/hashicorp/terraform-ls/issues/2065))
+
+## 0.39.0-beta1 (09 February 2026)
+
+INTERNAL:
+
+* Bumped terraform-schema ([#2061](https://github.com/hashicorp/terraform-ls/issues/2061)) ([#2062](https://github.com/hashicorp/terraform-ls/issues/2062))
+
+## 0.38.8 (02 July 2026)
+
+ENHANCEMENTS:
+
+* Added type attribute to 1.15 output blocks ([terraform-schema#525](https://github.com/hashicorp/terraform-schema/issues/525))
+* Added failure_tolerance and eager_plan attribute to deployment_group ([terraform-schema#528](https://github.com/hashicorp/terraform-schema/issues/528))
+
 ## 0.38.7 (27 May 2026)
 
 ENHANCEMENTS:
